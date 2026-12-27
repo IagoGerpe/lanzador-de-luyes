@@ -25,6 +25,7 @@ Como el programa no tiene un certificado de pago, Windows puede avisar de que no
 
 - Solo añade archivos a la carpeta de Among Us, y sabe quitarlos. No cambia los del juego.
 - Descarga [BepInEx](https://github.com/BepInEx/BepInEx), [Reactor](https://github.com/NuclearPowered/Reactor) y [MiraAPI](https://github.com/All-Of-Us-Mods/MiraAPI) de sus páginas oficiales, y comprueba que son los archivos esperados.
+- Si marcas [Town of Us: Mira](https://github.com/AU-Avengers/TOU-Mira), hace lo mismo con él y con lo que necesita: [CorsacCosmetics](https://github.com/XtraCube/CorsacCosmetics), [AchievementsAPI](https://github.com/am-clonec/AchievementsAPI) e [Il2CppInteropGcFix](https://github.com/AU-Avengers/Il2CppInteropGcFix). Son de sus autores, no de Luyes, y no se reparten desde aquí.
 - Cada publicación va firmada. Si un archivo no es exactamente el que se firmó, no lo usa.
 - No recoge ni envía datos tuyos.
 
